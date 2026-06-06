@@ -1,0 +1,62 @@
+#box01 {
+    width: 900px;
+    height: 400px;
+    background-color: black;
+    margin: 100px auto;
+    border-radius: 50px;
+    color: white;
+    padding-left: 50px;
+    padding-top: 50px;
+
+}
+
+#iconimage {
+    width: 50px;
+    height: 50px;
+}
+
+#box02 {
+    margin-left: 200px;
+    width: 500px;
+    height: 50px;
+    background-color: aliceblue;
+    border-radius: 5px;
+    color: black;
+}
+
+#Emailorphone {
+    color: black;
+    margin-left: 10px;
+    padding-top: 15px;
+}
+
+#forgot {
+    padding-left: 200px;
+}
+
+#notyour {
+    padding-top: 20px;
+    padding-left: 200px;
+}
+
+#createAccount {
+    margin-left: 400px;
+    display: inline-block;
+}
+
+#box03 {
+    
+    width: 100px;
+    height: 50px;
+    background-color: aliceblue;
+    border-radius: 30px;
+    color: black;
+    margin-left: 20px;
+    display: inline-block;
+}
+
+#next {
+    color: black;
+    text-align: center;
+    padding-top: 0px;
+}
